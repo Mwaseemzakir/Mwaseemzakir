@@ -80,7 +80,12 @@ public sealed class MuhammadWaseem : SoftwareEngineer
 
 ## Latest Articles
 
-<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:START -->- [Global Query Filters in EF Core](https://medium.com/net-newsletter-by-waseem/global-query-filters-in-ef-core-5b2a7acbbe83?source=rss-d533ea8fc779------2)
+- [Offset, Keyset, and Cursor Pagination in .NET: When to Use Each](https://medium.com/net-newsletter-by-waseem/offset-keyset-and-cursor-pagination-in-net-when-to-use-each-edf57b11ca0c?source=rss-d533ea8fc779------2)
+- [4 Ways to Run Background Jobs in .NET and When to Use Each](https://medium.com/net-newsletter-by-waseem/4-ways-to-run-background-jobs-in-net-and-when-to-use-each-6df24d3c61d6?source=rss-d533ea8fc779------2)
+- [The ASP .NET Core Pipeline Order Nobody Explains Properly](https://medium.com/net-newsletter-by-waseem/the-asp-net-core-pipeline-order-nobody-explains-properly-842ea41a4f8e?source=rss-d533ea8fc779------2)
+- [Migrating From MinIO to Cloudflare R2 &lpar;And Saving Myself a VPS Upgrade&rpar;](https://medium.com/net-newsletter-by-waseem/migrating-from-minio-to-cloudflare-r2-and-saving-myself-a-vps-upgrade-bed94205b2ac?source=rss-d533ea8fc779------2)
+- [100+ Digital Product Ideas to Sell on Gumroad Without a Big Budget](https://medium.com/stackframe/100-digital-product-ideas-to-sell-on-gumroad-without-a-big-budget-f76669879a1e?source=rss-d533ea8fc779------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
