@@ -10,3 +10,7 @@ desktop.ini
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
