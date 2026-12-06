@@ -1,0 +1,24 @@
+name: GitHub Stats Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          # Push to whichever branch the workflow runs on (the default branch for
+          # scheduled runs), so it works whether the repo uses main or master.
+          BRANCH_NAME: ${{ github.ref_name }}
+          TIME_ZONE: "Asia/Karachi"
+          THEME: "tokyonight"

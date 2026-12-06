@@ -1,0 +1,6 @@
+# Normalize line endings so edits on Windows don't create noisy diffs
+* text=auto eol=lf
+*.svg text eol=lf
+*.png binary
+*.jpg binary
+*.gif binary
